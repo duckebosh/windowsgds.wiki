@@ -20,7 +20,7 @@ Win 10 Version 21H2  | [64 bit](https://tb.rg-adguard.net/dl.php?go=35782c91 "64
 
 ### How to change your mouse cursor
 
-<img src="images/windowscursor.png" width="410" height="400" >
+<img src="https://github.com/duckebosh/windowsgds/blob/main/images/windowscursor.png" width="410" height="400" >
 
 Are you tired of that boring default cursor in Windows and think it's time to change it? Here is how! 
 #### Windows 10
@@ -28,19 +28,19 @@ Are you tired of that boring default cursor in Windows and think it's time to ch
 
 <br>
 
-<img src="images/yjCFGP.png" >
+<img src="https://github.com/duckebosh/windowsgds/blob/main/images/yjCFGP.png" >
 
 <br>
 
 2. Select the first option before scrolling down and selecting 'Adjust mouse & cursor size' from Related settings.
 
-<img src="images/XLZry3.png" >
+<img src="https://github.com/duckebosh/windowsgds/blob/main/images/XLZry3.png" >
 
 <br> 
 
 3. From this new page, we can change the colour, size and feedback of your cursor optimising it for your use.
 
-<img src="images/cursoroptions.png" >
+<img src="https://github.com/duckebosh/windowsgds/blob/main/images/cursoroptions.png" >
 
 <hr>
 
@@ -49,7 +49,7 @@ Are you tired of that boring default cursor in Windows and think it's time to ch
 
 <br>
 
-<img src="images/searchmousesettings.png" >
+<img src="https://github.com/duckebosh/windowsgds/blob/main/images/searchmousesettings.png" >
 
 <br>
 
